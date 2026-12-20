@@ -1,0 +1,44 @@
+[project]
+name = "retail-ops-agent"
+version = "0.1.0"
+description = "AI operations agent and MCP server for retail / POS back-office automation"
+authors = [
+    { name = "krishanSKDA", email = "kdanushka917@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.1",
+    "mcp>=2.3.0",
+    "openai>=3.71.0",
+    "pydantic-settings>=2.16.4",
+    "python-dotenv>=1.2.4",
+    "sqlalchemy>=2.1.10",
+]
+
+[project.scripts]
+retail-ops-mcp = "retail_ops_agent.mcp_server.server:main"
+retail-ops-seed = "retail_ops_agent.db.seed:main"
+retail-ops-chat = "retail_ops_agent.agent.chat:main"
+retail-ops-api = "retail_ops_agent.api.app:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
+
+# Async tests use AnyIO's pytest plugin (installed with the MCP SDK): mark them with pytest.mark.anyio.
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]

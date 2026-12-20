@@ -1,0 +1,166 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* ---------- Design tokens: steel and blueprint ---------- */
+
+:root {
+  color-scheme: light;
+  --bg: #eef1f4; /* steel */
+  --panel: #ffffff;
+  --well: #f5f7f9; /* recessed areas: code, inputs, table heads */
+  --line: #d9dfe5;
+  --line-strong: #c3cbd3;
+  --ink: #17202a;
+  --muted: #5b6773;
+  --faint: #7d8894;
+
+  --accent: #1f5fae; /* blueprint: actions */
+  --accent-hover: #194f93;
+  --accent-soft: #e3ecf8;
+  --link: #1f5fae;
+  --data: #1f5fae; /* chart marks, validated on --panel */
+  --grid: #e7ebef;
+
+  --amber: #e8a317; /* safety amber: stockout risk only */
+  --amber-soft: #fdf3dc;
+  --amber-ink: #6e4a00;
+  --good: #2e7d4f;
+  --good-soft: #e2f1e8;
+  --bad: #c2412d;
+  --bad-soft: #fbe9e5;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #121a23;
+  --panel: #18222d;
+  --well: #1d2834;
+  --line: #2a3643;
+  --line-strong: #3a4857;
+  --ink: #e6ebf0;
+  --muted: #9aa6b2;
+  --faint: #76828f;
+
+  --accent: #3a78c6;
+  --accent-hover: #4a87d4;
+  --accent-soft: #1c2e45;
+  --link: #82b2ea;
+  --data: #5592da; /* validated on --panel (dark) */
+  --grid: #243140;
+
+  --amber: #f2b94b;
+  --amber-soft: #33290f;
+  --amber-ink: #f5cf80;
+  --good: #5cbb87;
+  --good-soft: #15291d;
+  --bad: #e7806d;
+  --bad-soft: #36201b;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-well: var(--well);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-link: var(--link);
+  --color-data: var(--data);
+  --color-grid: var(--grid);
+  --color-amber: var(--amber);
+  --color-amber-soft: var(--amber-soft);
+  --color-amber-ink: var(--amber-ink);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+
+  --font-sans: "Archivo Variable", ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
+}
+
+/* Archivo's width axis: narrow for figures and headings (shelf-label feel), normal for reading. */
+@utility narrow {
+  font-stretch: 82%;
+}
+@utility condensed {
+  font-stretch: 70%;
+}
+
+/* ---------- Base ---------- */
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "tnum" 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+::selection {
+  background: var(--accent-soft);
+}
+
+/* Markdown answers use the console's own tokens in both themes. */
+.prose {
+  --tw-prose-body: var(--ink);
+  --tw-prose-headings: var(--ink);
+  --tw-prose-bold: var(--ink);
+  --tw-prose-links: var(--link);
+  --tw-prose-bullets: var(--faint);
+  --tw-prose-counters: var(--muted);
+  --tw-prose-hr: var(--line);
+  --tw-prose-th-borders: var(--line-strong);
+  --tw-prose-td-borders: var(--line);
+  --tw-prose-code: var(--ink);
+  --tw-prose-quotes: var(--muted);
+}
+.prose table {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes grow-up {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
