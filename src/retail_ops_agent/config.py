@@ -28,6 +28,8 @@ class Settings(BaseSettings):
     # Reasoning effort for gpt-5 / o-series models. Leave empty for non-reasoning models like gpt-4o-mini.
     openai_reasoning_effort: str = "low"
     agent_max_tool_rounds: int = 8
+    # Model for reading invoices; empty means use OPENAI_MODEL.
+    invoice_model: str = ""
     # Optional: your model's prices in USD per 1M tokens, to show estimated cost per answer in the UI.
     openai_input_usd_per_mtok: float | None = None
     openai_output_usd_per_mtok: float | None = None

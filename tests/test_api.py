@@ -44,7 +44,7 @@ def client(session_factory):
 
 def test_health(client):
     body = client.get("/api/health").json()
-    assert body["status"] == "ok" and body["tools"] == 7 and body["model"] == "gpt-5.4-nano"
+    assert body["status"] == "ok" and body["tools"] == 8 and body["model"] == "gpt-5.4-nano"
 
 
 def test_list_tools_includes_schema(client):
@@ -166,6 +166,80 @@ def test_cost_estimate_when_prices_configured(session_factory):
         usage = c.post("/api/chat", json={"message": "hi"}).json()["usage"]
     # fake response: 100 input + 20 output tokens
     assert usage["cost_usd"] == pytest.approx((100 * 0.2 + 20 * 1.0) / 1_000_000)
+
+
+class FakeExtractor:
+    def __init__(self, invoice):
+        self.invoice = invoice
+        self.calls = 0
+
+    async def extract(self, content, media_type, filename):
+        from retail_ops_agent.invoices.extract import ExtractionResult
+
+        self.calls += 1
+        return ExtractionResult(self.invoice, "fake-model", 900, 120, 25)
+
+
+def test_invoice_upload_review_and_approve(fresh_factory, tmp_path):
+    from retail_ops_agent.invoices.schema import ExtractedInvoice, ExtractedLine
+
+    extracted = ExtractedInvoice(
+        supplier_name="BuildRight Distributors Ltd",
+        invoice_number="INV-2026-1",
+        invoice_date="2026-12-10",
+        currency="USD",
+        lines=[
+            ExtractedLine(
+                description="Portland Cement 50kg",
+                supplier_code="CEM-001",
+                quantity=10,
+                unit_price=7.2,
+                line_total=72.0,
+            ),
+            ExtractedLine(
+                description="Mystery item", supplier_code=None, quantity=2, unit_price=1.0, line_total=2.0
+            ),
+        ],
+        subtotal=74.0,
+        tax=0.0,
+        total=74.0,
+    )
+    fake = FakeExtractor(extracted)
+    settings = Settings(_env_file=None, openai_api_key=None)
+    app = create_app(fresh_factory, settings, invoice_extractor=fake, invoice_storage=tmp_path)
+    with TestClient(app) as c:
+        resp = c.post("/api/invoices", files={"file": ("inv.pdf", b"%PDF-1.4 fake", "application/pdf")})
+        assert resp.status_code == 201, resp.text
+        inv = resp.json()
+        assert inv["status"] == "needs_review" and inv["blocking_count"] == 1
+        assert inv["lines"][0]["product"]["sku"] == "CEM-001"
+
+        assert c.get(f"/api/invoices/{inv['id']}/file").content == b"%PDF-1.4 fake"
+        listing = c.get("/api/invoices").json()
+        assert listing["counts"] == {"needs_review": 1} and listing["invoices"][0]["id"] == inv["id"]
+
+        # approving with an unmatched line is refused
+        assert c.post(f"/api/invoices/{inv['id']}/approve", json={}).status_code == 409
+        mystery = inv["lines"][1]["id"]
+        inv = c.patch(f"/api/invoices/{inv['id']}/lines/{mystery}", json={"ignored": True}).json()
+        assert inv["blocking_count"] == 0
+
+        stock_before = inv["lines"][0]["product"]["stock_qty"]
+        approved = c.post(f"/api/invoices/{inv['id']}/approve", json={"note": "ok"}).json()
+        assert approved["status"] == "approved"
+        assert approved["lines"][0]["product"]["stock_qty"] == stock_before + 10
+
+        assert c.get("/api/products", params={"q": "cement"}).json()[0]["sku"] in {"CEM-001", "SOL-125"}
+        assert c.get("/api/invoices/9999").status_code == 404
+
+
+def test_invoice_upload_rejects_bad_files_and_missing_key(fresh_factory, tmp_path):
+    settings = Settings(_env_file=None, openai_api_key=None)
+    with TestClient(create_app(fresh_factory, settings, invoice_storage=tmp_path)) as c:
+        assert c.post("/api/invoices", files={"file": ("a.txt", b"hello", "text/plain")}).status_code == 400
+        assert (
+            c.post("/api/invoices", files={"file": ("a.pdf", b"%PDF", "application/pdf")}).status_code == 503
+        )
 
 
 def test_cost_is_null_without_prices(session_factory):

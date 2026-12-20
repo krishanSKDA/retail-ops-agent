@@ -11,6 +11,7 @@ EXPECTED_TOOLS = {
     "sales_summary",
     "top_products",
     "list_suppliers",
+    "list_invoices",
 }
 
 pytestmark = pytest.mark.anyio

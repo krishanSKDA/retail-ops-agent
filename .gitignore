@@ -17,3 +17,6 @@ data/
 
 # Local Claude Code settings (machine-specific)
 .claude/
+
+# Eval run details (large; regenerate with retail-ops-eval). Markdown reports are kept.
+evals/results/*.json

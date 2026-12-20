@@ -1,16 +1,18 @@
 import type { ReactNode } from "react";
-import { Bot, LayoutGrid, Monitor, Moon, Sun, Wrench } from "lucide-react";
+import { Bot, FileText, LayoutGrid, Monitor, Moon, Sun, Wrench } from "lucide-react";
 import type { Route, ThemePref } from "../lib/hooks";
 import type { Health } from "../types";
 
 const NAV: { route: Route; label: string; icon: typeof Bot; hint: string }[] = [
   { route: "overview", label: "Overview", icon: LayoutGrid, hint: "Sales and stock at a glance" },
+  { route: "invoices", label: "Invoices", icon: FileText, hint: "Read, check and approve supplier invoices" },
   { route: "assistant", label: "Assistant", icon: Bot, hint: "Ask questions about your store" },
   { route: "tools", label: "Tools", icon: Wrench, hint: "Run MCP tools directly" },
 ];
 
 export const PAGE_TITLES: Record<Route, string> = {
   overview: "Overview",
+  invoices: "Invoices",
   assistant: "Assistant",
   tools: "Tools",
 };
@@ -22,6 +24,7 @@ export default function Shell({
   healthError,
   theme,
   onTheme,
+  badges = {},
   children,
 }: {
   route: Route;
@@ -30,6 +33,7 @@ export default function Shell({
   healthError: Error | null;
   theme: ThemePref;
   onTheme: (t: ThemePref) => void;
+  badges?: Partial<Record<Route, number>>;
   children: ReactNode;
 }) {
   return (
@@ -63,6 +67,12 @@ export default function Shell({
               >
                 <Icon className={`h-4 w-4 ${active ? "text-link" : ""}`} aria-hidden />
                 {label}
+                {!!badges[r] && (
+                  <span className="ml-auto rounded-full bg-accent px-1.5 text-[11px] font-semibold leading-[18px] text-white tabular-nums">
+                    {badges[r]}
+                    <span className="sr-only"> waiting</span>
+                  </span>
+                )}
               </a>
             );
           })}

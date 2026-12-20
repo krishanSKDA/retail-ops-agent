@@ -2,25 +2,26 @@ import { useCallback, useEffect, useState } from "react";
 
 // ---------- Hash routing (works when FastAPI serves the built app as static files) ----------
 
-export type Route = "overview" | "assistant" | "tools";
-const ROUTES: Route[] = ["overview", "assistant", "tools"];
+export type Route = "overview" | "invoices" | "assistant" | "tools";
+const ROUTES: Route[] = ["overview", "invoices", "assistant", "tools"];
 
-function readRoute(): Route {
-  const r = window.location.hash.replace(/^#\/?/, "") as Route;
-  return ROUTES.includes(r) ? r : "overview";
+/** "#/invoices/12" -> { route: "invoices", param: "12" } */
+function readRoute(): { route: Route; param: string | null } {
+  const [r, param] = window.location.hash.replace(/^#\/?/, "").split("/");
+  return { route: ROUTES.includes(r as Route) ? (r as Route) : "overview", param: param || null };
 }
 
-export function useRoute(): [Route, (r: Route) => void] {
-  const [route, setRoute] = useState<Route>(readRoute);
+export function useRoute(): [Route, (r: Route, param?: string | number | null) => void, string | null] {
+  const [state, setState] = useState(readRoute);
   useEffect(() => {
-    const onHash = () => setRoute(readRoute());
+    const onHash = () => setState(readRoute());
     window.addEventListener("hashchange", onHash);
     return () => window.removeEventListener("hashchange", onHash);
   }, []);
-  const navigate = useCallback((r: Route) => {
-    window.location.hash = `/${r}`;
+  const navigate = useCallback((r: Route, param?: string | number | null) => {
+    window.location.hash = param != null ? `/${r}/${param}` : `/${r}`;
   }, []);
-  return [route, navigate];
+  return [state.route, navigate, state.param];
 }
 
 // ---------- Theme ----------

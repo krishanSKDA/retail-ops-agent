@@ -14,6 +14,7 @@ from collections import OrderedDict
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 from dataclasses import asdict, dataclass, field
+from pathlib import Path
 from typing import Any
 
 import openai
@@ -29,9 +30,13 @@ from retail_ops_agent import __version__
 from retail_ops_agent.agent.chat import Answered, PosAgent, ToolFinished, ToolStarted, Turn, Usage
 from retail_ops_agent.config import PROJECT_ROOT, Settings, get_settings
 from retail_ops_agent.db import get_session_factory, init_db
+from retail_ops_agent.invoices.extract import InvoiceExtractor
+from retail_ops_agent.invoices.service import DEFAULT_STORAGE
 from retail_ops_agent.mcp_server.server import create_server
 from retail_ops_agent.services import analytics
 from retail_ops_agent.services.analytics import Overview
+
+from .invoices import build_router as invoice_router
 
 MAX_SESSIONS = 50
 FRONTEND_DIST = PROJECT_ROOT / "frontend" / "dist"
@@ -106,6 +111,8 @@ def create_app(
     session_factory: sessionmaker[Session] | None = None,
     settings: Settings | None = None,
     openai_client: Any = None,
+    invoice_extractor: InvoiceExtractor | None = None,
+    invoice_storage: Path = DEFAULT_STORAGE,
 ) -> FastAPI:
     settings = settings or get_settings()
     started_at = time.time()
@@ -329,6 +336,8 @@ def create_app(
     @app.delete("/api/chat/{session_id}", status_code=204)
     async def reset_chat(session_id: str, request: Request) -> None:
         request.app.state.sessions.pop(session_id, None)
+
+    app.include_router(invoice_router(settings, invoice_extractor, invoice_storage))
 
     # Serve the built React app (npm run build) from the same origin, if it exists.
     if FRONTEND_DIST.is_dir():

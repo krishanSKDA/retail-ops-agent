@@ -69,6 +69,82 @@ export interface Overview {
   urgent_stock: LowStockItem[];
 }
 
+// ---------- Invoices ----------
+
+export type InvoiceStatus = "needs_review" | "approved" | "rejected";
+
+export interface InvoiceSummary {
+  id: number;
+  created_at: string;
+  status: InvoiceStatus;
+  file_name: string;
+  supplier: string | null;
+  printed_supplier: string;
+  invoice_number: string;
+  invoice_date: string | null;
+  total: number | null;
+  currency: string | null;
+  line_count: number;
+  blocking_count: number;
+  warning_count: number;
+}
+
+export interface InvoiceIssue {
+  code: string;
+  severity: "blocking" | "warning";
+  message: string;
+  line: number | null;
+}
+
+export interface MatchAlternative {
+  product_id: number;
+  sku: string;
+  name: string;
+  score: number;
+}
+
+export interface InvoiceLine {
+  id: number;
+  position: number;
+  description: string;
+  supplier_code: string | null;
+  quantity: number;
+  unit_price: number | null;
+  line_total: number | null;
+  product: { id: number; sku: string; name: string; stock_qty: number; cost: number | null } | null;
+  match_confidence: number;
+  match_method: "alias" | "sku" | "name" | "manual" | "charge" | "none";
+  match_status: "matched" | "suggested" | "unmatched" | "charge";
+  alternatives: MatchAlternative[];
+  ignored: boolean;
+}
+
+export interface InvoiceDetail extends InvoiceSummary {
+  media_type: string;
+  supplier_id: number | null;
+  supplier_confidence: number;
+  subtotal: number | null;
+  tax: number | null;
+  issues: InvoiceIssue[];
+  ready: boolean;
+  model: string;
+  input_tokens: number;
+  output_tokens: number;
+  extraction_ms: number;
+  reviewed_at: string | null;
+  review_note: string | null;
+  lines: InvoiceLine[];
+}
+
+export interface ProductHit {
+  id: number;
+  sku: string;
+  name: string;
+  category: string;
+  stock_qty: number;
+  supplier: string;
+}
+
 // ---------- Tools ----------
 
 export interface JsonSchemaProperty {

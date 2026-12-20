@@ -31,3 +31,14 @@ def session_factory(tmp_path_factory) -> sessionmaker[Session]:
 def session(session_factory):
     with session_factory() as s:
         yield s
+
+
+@pytest.fixture
+def fresh_factory(tmp_path) -> sessionmaker[Session]:
+    """A private database per test, for tests that change data (invoices, stock)."""
+    engine = make_engine(f"sqlite:///{(tmp_path / 'fresh.db').as_posix()}")
+    Base.metadata.create_all(engine)
+    factory = sessionmaker(engine, expire_on_commit=False)
+    with factory() as s:
+        seed(s, days=2, now=NOW)
+    return factory

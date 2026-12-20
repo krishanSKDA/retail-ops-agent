@@ -1,7 +1,11 @@
 import type {
   ChatStreamEvent,
   Health,
+  InvoiceDetail,
+  InvoiceStatus,
+  InvoiceSummary,
   Overview,
+  ProductHit,
   SessionOut,
   ToolCallResult,
   ToolInfo,
@@ -84,8 +88,45 @@ async function streamChat(
   }
 }
 
+async function uploadInvoice(file: File): Promise<InvoiceDetail> {
+  const form = new FormData();
+  form.append("file", file);
+  let res: Response;
+  try {
+    res = await fetch("/api/invoices", { method: "POST", body: form }); // browser sets the multipart header
+  } catch {
+    throw new ApiError("Can't reach the API. Check that retail-ops-api is running.", 0, null);
+  }
+  if (!res.ok) throw await errorFrom(res);
+  return res.json();
+}
+
+export interface LineUpdate {
+  product_id?: number;
+  clear_product?: boolean;
+  ignored?: boolean;
+  quantity?: number;
+}
+
 export const api = {
   health: () => request<Health>("/api/health"),
+  invoices: (status?: InvoiceStatus) =>
+    request<{ counts: Partial<Record<InvoiceStatus, number>>; invoices: InvoiceSummary[] }>(
+      `/api/invoices${status ? `?status=${status}` : ""}`,
+    ),
+  invoice: (id: number) => request<InvoiceDetail>(`/api/invoices/${id}`),
+  invoiceFileUrl: (id: number) => `/api/invoices/${id}/file`,
+  uploadInvoice,
+  updateLine: (invoiceId: number, lineId: number, body: LineUpdate) =>
+    request<InvoiceDetail>(`/api/invoices/${invoiceId}/lines/${lineId}`, {
+      method: "PATCH",
+      body: JSON.stringify(body),
+    }),
+  approveInvoice: (id: number, note?: string) =>
+    request<InvoiceDetail>(`/api/invoices/${id}/approve`, { method: "POST", body: JSON.stringify({ note }) }),
+  rejectInvoice: (id: number, note?: string) =>
+    request<InvoiceDetail>(`/api/invoices/${id}/reject`, { method: "POST", body: JSON.stringify({ note }) }),
+  products: (q: string) => request<ProductHit[]>(`/api/products?q=${encodeURIComponent(q)}&limit=12`),
   overview: () => request<Overview>("/api/overview"),
   tools: () => request<ToolInfo[]>("/api/tools"),
   callTool: (name: string, args: Record<string, unknown>) =>

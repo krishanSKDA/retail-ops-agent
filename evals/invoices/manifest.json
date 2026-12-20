@@ -1,0 +1,2770 @@
+{
+  "seed": 2026,
+  "generated_for": "2026-12-20",
+  "invoices": [
+    {
+      "id": "inv-001",
+      "file": "inv-001.pdf",
+      "kind": "pdf",
+      "layout": "classic",
+      "supplier": "BuildRight Distributors",
+      "printed_supplier": "BuildRight Distributors Ltd",
+      "invoice_number": "INV-2026-80604",
+      "invoice_date": "2026-12-19",
+      "printed_date": "2026-12-19",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Plywood Sheet 12mm",
+          "supplier_code": "PLY-012",
+          "quantity": 11,
+          "unit_price": 18.63,
+          "line_total": 204.93,
+          "expected_sku": "PLY-012"
+        },
+        {
+          "description": "Wire Nails 50mm 1kg",
+          "supplier_code": "NLS-050",
+          "quantity": 8,
+          "unit_price": 1.73,
+          "line_total": 13.84,
+          "expected_sku": "NLS-050"
+        },
+        {
+          "description": "Portland Cement 50kg",
+          "supplier_code": "CEM-001",
+          "quantity": 50,
+          "unit_price": 7.35,
+          "line_total": 367.5,
+          "expected_sku": "CEM-001"
+        },
+        {
+          "description": "Steel Rebar 10mm x 6m",
+          "supplier_code": "RBR-010",
+          "quantity": 40,
+          "unit_price": 6.9,
+          "line_total": 276.0,
+          "expected_sku": "RBR-010"
+        }
+      ],
+      "subtotal": 862.27,
+      "tax_rate": 0.05,
+      "tax": 43.11,
+      "total": 905.38
+    },
+    {
+      "id": "inv-002",
+      "file": "inv-002.pdf",
+      "kind": "pdf",
+      "layout": "classic",
+      "supplier": "BuildRight Distributors",
+      "printed_supplier": "BuildRight Distributors Ltd",
+      "invoice_number": "INV-2026-49428",
+      "invoice_date": "2026-11-27",
+      "printed_date": "2026-11-27",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Red Clay Brick",
+          "supplier_code": "BRK-001",
+          "quantity": 40,
+          "unit_price": 0.31,
+          "line_total": 12.4,
+          "expected_sku": "BRK-001"
+        },
+        {
+          "description": "Portland Cement 50kg",
+          "supplier_code": "CEM-001",
+          "quantity": 40,
+          "unit_price": 7.28,
+          "line_total": 291.2,
+          "expected_sku": "CEM-001"
+        },
+        {
+          "description": "Fuel surcharge",
+          "supplier_code": null,
+          "quantity": 1,
+          "unit_price": 4.75,
+          "line_total": 4.75,
+          "expected_sku": null
+        }
+      ],
+      "subtotal": 308.35,
+      "tax_rate": 0.08,
+      "tax": 24.67,
+      "total": 333.02
+    },
+    {
+      "id": "inv-003",
+      "file": "inv-003.pdf",
+      "kind": "pdf",
+      "layout": "classic",
+      "supplier": "Volt Electrical Co.",
+      "printed_supplier": "Volt Electrical Company",
+      "invoice_number": "V055145",
+      "invoice_date": "2026-12-03",
+      "printed_date": "2026-12-03",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Elec. Wire 2.5mm 100m",
+          "supplier_code": "VE-24199",
+          "quantity": 40,
+          "unit_price": 37.18,
+          "line_total": 1487.2,
+          "expected_sku": "CBL-25"
+        },
+        {
+          "description": "MCB 16A",
+          "supplier_code": "VE-87690",
+          "quantity": 100,
+          "unit_price": 2.87,
+          "line_total": 287.0,
+          "expected_sku": "MCB-16A"
+        },
+        {
+          "description": "Switch Plate 1-Gang",
+          "supplier_code": "VE-82399",
+          "quantity": 25,
+          "unit_price": 0.84,
+          "line_total": 21.0,
+          "expected_sku": "SWT-1G"
+        },
+        {
+          "description": "PVC Insulating Tape",
+          "supplier_code": "VE-15225",
+          "quantity": 30,
+          "unit_price": 0.29,
+          "line_total": 8.7,
+          "expected_sku": "INS-TAP"
+        },
+        {
+          "description": "LED Lamp 9W",
+          "supplier_code": "VE-53254",
+          "quantity": 100,
+          "unit_price": 0.95,
+          "line_total": 95.0,
+          "expected_sku": "LED-09W"
+        },
+        {
+          "description": "Elec. Wire 1.5mm 100m",
+          "supplier_code": "VE-94884",
+          "quantity": 10,
+          "unit_price": 25.88,
+          "line_total": 258.8,
+          "expected_sku": "CBL-15"
+        },
+        {
+          "description": "Wall Outlet 13A",
+          "supplier_code": "VE-31352",
+          "quantity": 100,
+          "unit_price": 1.43,
+          "line_total": 143.0,
+          "expected_sku": "SKT-13A"
+        }
+      ],
+      "subtotal": 2300.7,
+      "tax_rate": 0.15,
+      "tax": 345.1,
+      "total": 2645.8
+    },
+    {
+      "id": "inv-004",
+      "file": "inv-004.pdf",
+      "kind": "pdf",
+      "layout": "classic",
+      "supplier": "Volt Electrical Co.",
+      "printed_supplier": "Volt Electrical Company",
+      "invoice_number": "V088482",
+      "invoice_date": "2026-11-20",
+      "printed_date": "2026-11-20",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "LED Lamp 9W",
+          "supplier_code": "VE-53254",
+          "quantity": 5,
+          "unit_price": 0.98,
+          "line_total": 4.9,
+          "expected_sku": "LED-09W"
+        },
+        {
+          "description": "PVC Insulating Tape",
+          "supplier_code": "VE-15225",
+          "quantity": 50,
+          "unit_price": 0.31,
+          "line_total": 15.5,
+          "expected_sku": "INS-TAP"
+        },
+        {
+          "description": "Elec. Wire 2.5mm 100m",
+          "supplier_code": "VE-24199",
+          "quantity": 10,
+          "unit_price": 38.5,
+          "line_total": 385.0,
+          "expected_sku": "CBL-25"
+        },
+        {
+          "description": "Elec. Wire 1.5mm 100m",
+          "supplier_code": "VE-94884",
+          "quantity": 30,
+          "unit_price": 25.95,
+          "line_total": 778.5,
+          "expected_sku": "CBL-15"
+        },
+        {
+          "description": "MCB 16A",
+          "supplier_code": "VE-87690",
+          "quantity": 40,
+          "unit_price": 2.97,
+          "line_total": 118.8,
+          "expected_sku": "MCB-16A"
+        }
+      ],
+      "subtotal": 1302.7,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "total": 1302.7
+    },
+    {
+      "id": "inv-005",
+      "file": "inv-005.pdf",
+      "kind": "pdf",
+      "layout": "classic",
+      "supplier": "FlowLine Plumbing Supply",
+      "printed_supplier": "FlowLine Plumbing Supply Co.",
+      "invoice_number": "FL/2026/67112",
+      "invoice_date": "2026-11-20",
+      "printed_date": "20-Nov-2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "PTFE Thrd Sl Tp",
+          "supplier_code": "TFL-TAP",
+          "quantity": 30,
+          "unit_price": 0.25,
+          "line_total": 7.5,
+          "expected_sku": "TFL-TAP"
+        },
+        {
+          "description": "PVC Elb 20mm",
+          "supplier_code": "ELB-020",
+          "quantity": 24,
+          "unit_price": 0.18,
+          "line_total": 4.32,
+          "expected_sku": "ELB-020"
+        },
+        {
+          "description": "Brs Bib Tap 1/2in",
+          "supplier_code": "TAP-BRS",
+          "quantity": 5,
+          "unit_price": 3.6,
+          "line_total": 18.0,
+          "expected_sku": "TAP-BRS"
+        },
+        {
+          "description": "PVC Solv Cmt 125ml",
+          "supplier_code": "SOL-125",
+          "quantity": 12,
+          "unit_price": 1.33,
+          "line_total": 15.96,
+          "expected_sku": "SOL-125"
+        },
+        {
+          "description": "PVC Pp 20mm x 3m",
+          "supplier_code": "PVC-020",
+          "quantity": 40,
+          "unit_price": 1.63,
+          "line_total": 65.2,
+          "expected_sku": "PVC-020"
+        },
+        {
+          "description": "PVC Pp 50mm x 3m",
+          "supplier_code": "PVC-050",
+          "quantity": 40,
+          "unit_price": 4.07,
+          "line_total": 162.8,
+          "expected_sku": "PVC-050"
+        },
+        {
+          "description": "Pallet deposit",
+          "supplier_code": null,
+          "quantity": 1,
+          "unit_price": 15.0,
+          "line_total": 15.0,
+          "expected_sku": null
+        }
+      ],
+      "subtotal": 288.78,
+      "tax_rate": 0.1,
+      "tax": 28.88,
+      "total": 317.66
+    },
+    {
+      "id": "inv-006",
+      "file": "inv-006.pdf",
+      "kind": "pdf",
+      "layout": "classic",
+      "supplier": "FlowLine Plumbing Supply",
+      "printed_supplier": "FlowLine Plumbing Supply Co.",
+      "invoice_number": "FL/2026/19283",
+      "invoice_date": "2026-11-23",
+      "printed_date": "23-Nov-2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "PTFE Thrd Sl Tp",
+          "supplier_code": "TFL-TAP",
+          "quantity": 10,
+          "unit_price": 0.25,
+          "line_total": 2.5,
+          "expected_sku": "TFL-TAP"
+        },
+        {
+          "description": "PVC Pp 50mm x 3m",
+          "supplier_code": "PVC-050",
+          "quantity": 50,
+          "unit_price": 4.04,
+          "line_total": 202.0,
+          "expected_sku": "PVC-050"
+        },
+        {
+          "description": "PVC Elb 20mm",
+          "supplier_code": "ELB-020",
+          "quantity": 12,
+          "unit_price": 0.19,
+          "line_total": 2.28,
+          "expected_sku": "ELB-020"
+        },
+        {
+          "description": "PVC Pp 20mm x 3m",
+          "supplier_code": "PVC-020",
+          "quantity": 40,
+          "unit_price": 1.64,
+          "line_total": 65.6,
+          "expected_sku": "PVC-020"
+        },
+        {
+          "description": "Brs Bib Tap 1/2in",
+          "supplier_code": "TAP-BRS",
+          "quantity": 24,
+          "unit_price": 3.79,
+          "line_total": 90.96,
+          "expected_sku": "TAP-BRS"
+        }
+      ],
+      "subtotal": 363.34,
+      "tax_rate": 0.05,
+      "tax": 18.17,
+      "total": 381.51
+    },
+    {
+      "id": "inv-007",
+      "file": "inv-007.pdf",
+      "kind": "pdf",
+      "layout": "classic",
+      "supplier": "FlowLine Plumbing Supply",
+      "printed_supplier": "FlowLine Plumbing Supply Co.",
+      "invoice_number": "FL/2026/98647",
+      "invoice_date": "2026-12-17",
+      "printed_date": "17-Dec-2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "PVC Pp 50mm x 3m",
+          "supplier_code": "PVC-050",
+          "quantity": 40,
+          "unit_price": 4.12,
+          "line_total": 164.8,
+          "expected_sku": "PVC-050"
+        },
+        {
+          "description": "PVC Solv Cmt 125ml",
+          "supplier_code": "SOL-125",
+          "quantity": 3,
+          "unit_price": 1.31,
+          "line_total": 3.93,
+          "expected_sku": "SOL-125"
+        },
+        {
+          "description": "Delivery charge",
+          "supplier_code": null,
+          "quantity": 1,
+          "unit_price": 12.5,
+          "line_total": 12.5,
+          "expected_sku": null
+        }
+      ],
+      "subtotal": 181.23,
+      "tax_rate": 0.15,
+      "tax": 27.18,
+      "total": 208.41
+    },
+    {
+      "id": "inv-008",
+      "file": "inv-008.pdf",
+      "kind": "pdf",
+      "layout": "classic",
+      "supplier": "Volt Electrical Co.",
+      "printed_supplier": "Volt Electrical Company",
+      "invoice_number": "V090873",
+      "invoice_date": "2026-11-11",
+      "printed_date": "2026-11-11",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "MCB 16A",
+          "supplier_code": "VE-87690",
+          "quantity": 5,
+          "unit_price": 2.87,
+          "line_total": 14.35,
+          "expected_sku": "MCB-16A"
+        },
+        {
+          "description": "PVC Insulating Tape",
+          "supplier_code": "VE-15225",
+          "quantity": 100,
+          "unit_price": 0.3,
+          "line_total": 30.0,
+          "expected_sku": "INS-TAP"
+        },
+        {
+          "description": "Switch Plate 1-Gang",
+          "supplier_code": "VE-82399",
+          "quantity": 40,
+          "unit_price": 0.86,
+          "line_total": 34.4,
+          "expected_sku": "SWT-1G"
+        },
+        {
+          "description": "Elec. Wire 1.5mm 100m",
+          "supplier_code": "VE-94884",
+          "quantity": 12,
+          "unit_price": 26.07,
+          "line_total": 312.84,
+          "expected_sku": "CBL-15"
+        }
+      ],
+      "subtotal": 391.59,
+      "tax_rate": 0.05,
+      "tax": 19.58,
+      "total": 411.17
+    },
+    {
+      "id": "inv-009",
+      "file": "inv-009.pdf",
+      "kind": "pdf",
+      "layout": "classic",
+      "supplier": "Volt Electrical Co.",
+      "printed_supplier": "Volt Electrical Company",
+      "invoice_number": "V006833",
+      "invoice_date": "2026-12-15",
+      "printed_date": "2026-12-15",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Elec. Wire 2.5mm 100m",
+          "supplier_code": "VE-24199",
+          "quantity": 100,
+          "unit_price": 37.56,
+          "line_total": 3756.0,
+          "expected_sku": "CBL-25"
+        },
+        {
+          "description": "Wall Outlet 13A",
+          "supplier_code": "VE-31352",
+          "quantity": 30,
+          "unit_price": 1.39,
+          "line_total": 41.7,
+          "expected_sku": "SKT-13A"
+        },
+        {
+          "description": "Elec. Wire 1.5mm 100m",
+          "supplier_code": "VE-94884",
+          "quantity": 12,
+          "unit_price": 26.03,
+          "line_total": 312.36,
+          "expected_sku": "CBL-15"
+        },
+        {
+          "description": "LED Lamp 9W",
+          "supplier_code": "VE-53254",
+          "quantity": 20,
+          "unit_price": 0.94,
+          "line_total": 18.8,
+          "expected_sku": "LED-09W"
+        }
+      ],
+      "subtotal": 4128.86,
+      "tax_rate": 0.1,
+      "tax": 412.89,
+      "total": 4541.75
+    },
+    {
+      "id": "inv-010",
+      "file": "inv-010.pdf",
+      "kind": "pdf",
+      "layout": "classic",
+      "supplier": "ColorCoat Paints",
+      "printed_supplier": "ColorCoat Paints & Coatings",
+      "invoice_number": "CC 84933",
+      "invoice_date": "2026-12-07",
+      "printed_date": "Dec 7, 2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Gloss Enamel Black 1L, standard grade",
+          "supplier_code": null,
+          "quantity": 12,
+          "unit_price": 5.04,
+          "line_total": 60.48,
+          "expected_sku": "PNT-ENM1"
+        },
+        {
+          "description": "Emulsion Paint White 4L \u2014 retail pack",
+          "supplier_code": null,
+          "quantity": 3,
+          "unit_price": 11.5,
+          "line_total": 34.5,
+          "expected_sku": "PNT-WHT4"
+        },
+        {
+          "description": "Paint Brush 2in (trade)",
+          "supplier_code": null,
+          "quantity": 100,
+          "unit_price": 0.91,
+          "line_total": 91.0,
+          "expected_sku": "BRS-050"
+        },
+        {
+          "description": "Paint Roller 9in (trade)",
+          "supplier_code": null,
+          "quantity": 12,
+          "unit_price": 2.41,
+          "line_total": 28.92,
+          "expected_sku": "RLR-009"
+        },
+        {
+          "description": "Emulsion Paint White 20L \u2014 retail pack",
+          "supplier_code": null,
+          "quantity": 8,
+          "unit_price": 42.31,
+          "line_total": 338.48,
+          "expected_sku": "PNT-WHT20"
+        },
+        {
+          "description": "Wall Primer 4L - each",
+          "supplier_code": null,
+          "quantity": 11,
+          "unit_price": 8.76,
+          "line_total": 96.36,
+          "expected_sku": "PRM-004"
+        }
+      ],
+      "subtotal": 649.74,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "total": 649.74
+    },
+    {
+      "id": "inv-011",
+      "file": "inv-011.pdf",
+      "kind": "pdf",
+      "layout": "modern",
+      "supplier": "ToolMaster Wholesale",
+      "printed_supplier": "TOOLMASTER WHOLESALE INC.",
+      "invoice_number": "TM-84726",
+      "invoice_date": "2026-12-11",
+      "printed_date": "11 December 2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "PLUGS WALL 8MM 100PC",
+          "supplier_code": "TM-19100",
+          "quantity": 2,
+          "unit_price": 1.1,
+          "line_total": 2.2,
+          "expected_sku": "ANC-008"
+        },
+        {
+          "description": "DISC CUTTING 115MM",
+          "supplier_code": "TM-26147",
+          "quantity": 20,
+          "unit_price": 0.6,
+          "line_total": 12.0,
+          "expected_sku": "CUT-115"
+        }
+      ],
+      "subtotal": 14.2,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "total": 14.2
+    },
+    {
+      "id": "inv-012",
+      "file": "inv-012.pdf",
+      "kind": "pdf",
+      "layout": "modern",
+      "supplier": "Volt Electrical Co.",
+      "printed_supplier": "Volt Electrical Company",
+      "invoice_number": "V024636",
+      "invoice_date": "2026-11-30",
+      "printed_date": "2026-11-30",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "PVC Insulating Tape",
+          "supplier_code": "VE-15225",
+          "quantity": 12,
+          "unit_price": 0.3,
+          "line_total": 3.6,
+          "expected_sku": "INS-TAP"
+        },
+        {
+          "description": "LED Lamp 9W",
+          "supplier_code": "VE-53254",
+          "quantity": 12,
+          "unit_price": 0.94,
+          "line_total": 11.28,
+          "expected_sku": "LED-09W"
+        },
+        {
+          "description": "Elec. Wire 1.5mm 100m",
+          "supplier_code": "VE-94884",
+          "quantity": 30,
+          "unit_price": 26.05,
+          "line_total": 781.5,
+          "expected_sku": "CBL-15"
+        }
+      ],
+      "subtotal": 796.38,
+      "tax_rate": 0.1,
+      "tax": 79.64,
+      "total": 876.02
+    },
+    {
+      "id": "inv-013",
+      "file": "inv-013.pdf",
+      "kind": "pdf",
+      "layout": "modern",
+      "supplier": "ColorCoat Paints",
+      "printed_supplier": "ColorCoat Paints & Coatings",
+      "invoice_number": "CC 743",
+      "invoice_date": "2026-12-05",
+      "printed_date": "Dec 5, 2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Gloss Enamel Black 1L (trade)",
+          "supplier_code": null,
+          "quantity": 8,
+          "unit_price": 5.04,
+          "line_total": 40.32,
+          "expected_sku": "PNT-ENM1"
+        },
+        {
+          "description": "Wall Primer 4L \u2014 retail pack",
+          "supplier_code": null,
+          "quantity": 7,
+          "unit_price": 8.91,
+          "line_total": 62.37,
+          "expected_sku": "PRM-004"
+        },
+        {
+          "description": "Paint Brush 2in, standard grade",
+          "supplier_code": null,
+          "quantity": 10,
+          "unit_price": 0.9,
+          "line_total": 9.0,
+          "expected_sku": "BRS-050"
+        }
+      ],
+      "subtotal": 111.69,
+      "tax_rate": 0.05,
+      "tax": 5.58,
+      "total": 117.27
+    },
+    {
+      "id": "inv-014",
+      "file": "inv-014.pdf",
+      "kind": "pdf",
+      "layout": "modern",
+      "supplier": "BuildRight Distributors",
+      "printed_supplier": "BuildRight Distributors Ltd",
+      "invoice_number": "INV-2026-38726",
+      "invoice_date": "2026-11-13",
+      "printed_date": "2026-11-13",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Wire Nails 50mm 1kg",
+          "supplier_code": "NLS-050",
+          "quantity": 2,
+          "unit_price": 1.68,
+          "line_total": 3.36,
+          "expected_sku": "NLS-050"
+        },
+        {
+          "description": "Red Clay Brick",
+          "supplier_code": "BRK-001",
+          "quantity": 12,
+          "unit_price": 0.32,
+          "line_total": 3.84,
+          "expected_sku": "BRK-001"
+        },
+        {
+          "description": "Steel Rebar 10mm x 6m",
+          "supplier_code": "RBR-010",
+          "quantity": 100,
+          "unit_price": 6.92,
+          "line_total": 692.0,
+          "expected_sku": "RBR-010"
+        },
+        {
+          "description": "Plywood Sheet 12mm",
+          "supplier_code": "PLY-012",
+          "quantity": 5,
+          "unit_price": 18.07,
+          "line_total": 90.35,
+          "expected_sku": "PLY-012"
+        },
+        {
+          "description": "Portland Cement 50kg",
+          "supplier_code": "CEM-001",
+          "quantity": 24,
+          "unit_price": 7.22,
+          "line_total": 173.28,
+          "expected_sku": "CEM-001"
+        }
+      ],
+      "subtotal": 962.83,
+      "tax_rate": 0.05,
+      "tax": 48.14,
+      "total": 1010.97
+    },
+    {
+      "id": "inv-015",
+      "file": "inv-015.pdf",
+      "kind": "pdf",
+      "layout": "modern",
+      "supplier": "Volt Electrical Co.",
+      "printed_supplier": "Volt Electrical Company",
+      "invoice_number": "V008477",
+      "invoice_date": "2026-11-12",
+      "printed_date": "2026-11-12",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "MCB 16A",
+          "supplier_code": "VE-87690",
+          "quantity": 24,
+          "unit_price": 2.83,
+          "line_total": 67.92,
+          "expected_sku": "MCB-16A"
+        },
+        {
+          "description": "LED Lamp 9W",
+          "supplier_code": "VE-53254",
+          "quantity": 30,
+          "unit_price": 0.93,
+          "line_total": 27.9,
+          "expected_sku": "LED-09W"
+        },
+        {
+          "description": "Elec. Wire 1.5mm 100m",
+          "supplier_code": "VE-94884",
+          "quantity": 5,
+          "unit_price": 26.4,
+          "line_total": 132.0,
+          "expected_sku": "CBL-15"
+        },
+        {
+          "description": "Elec. Wire 2.5mm 100m",
+          "supplier_code": "VE-24199",
+          "quantity": 12,
+          "unit_price": 38.33,
+          "line_total": 459.96,
+          "expected_sku": "CBL-25"
+        },
+        {
+          "description": "Fuel surcharge",
+          "supplier_code": null,
+          "quantity": 1,
+          "unit_price": 4.75,
+          "line_total": 4.75,
+          "expected_sku": null
+        }
+      ],
+      "subtotal": 692.53,
+      "tax_rate": 0.08,
+      "tax": 55.4,
+      "total": 747.93
+    },
+    {
+      "id": "inv-016",
+      "file": "inv-016.pdf",
+      "kind": "pdf",
+      "layout": "modern",
+      "supplier": "ColorCoat Paints",
+      "printed_supplier": "ColorCoat Paints & Coatings",
+      "invoice_number": "CC 82115",
+      "invoice_date": "2026-11-11",
+      "printed_date": "Nov 11, 2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Emulsion Paint White 20L, standard grade",
+          "supplier_code": null,
+          "quantity": 2,
+          "unit_price": 41.78,
+          "line_total": 83.56,
+          "expected_sku": "PNT-WHT20"
+        },
+        {
+          "description": "Gloss Enamel Black 1L - each",
+          "supplier_code": null,
+          "quantity": 8,
+          "unit_price": 5.24,
+          "line_total": 41.92,
+          "expected_sku": "PNT-ENM1"
+        },
+        {
+          "description": "Paint Brush 2in, standard grade",
+          "supplier_code": null,
+          "quantity": 10,
+          "unit_price": 0.89,
+          "line_total": 8.9,
+          "expected_sku": "BRS-050"
+        },
+        {
+          "description": "Emulsion Paint White 4L, standard grade",
+          "supplier_code": null,
+          "quantity": 3,
+          "unit_price": 11.22,
+          "line_total": 33.66,
+          "expected_sku": "PNT-WHT4"
+        }
+      ],
+      "subtotal": 168.04,
+      "tax_rate": 0.1,
+      "tax": 16.8,
+      "total": 184.84
+    },
+    {
+      "id": "inv-017",
+      "file": "inv-017.pdf",
+      "kind": "pdf",
+      "layout": "modern",
+      "supplier": "Volt Electrical Co.",
+      "printed_supplier": "Volt Electrical Company",
+      "invoice_number": "V065801",
+      "invoice_date": "2026-11-26",
+      "printed_date": "2026-11-26",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Wall Outlet 13A",
+          "supplier_code": "VE-31352",
+          "quantity": 100,
+          "unit_price": 1.38,
+          "line_total": 138.0,
+          "expected_sku": "SKT-13A"
+        },
+        {
+          "description": "Switch Plate 1-Gang",
+          "supplier_code": "VE-82399",
+          "quantity": 40,
+          "unit_price": 0.85,
+          "line_total": 34.0,
+          "expected_sku": "SWT-1G"
+        }
+      ],
+      "subtotal": 172.0,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "total": 172.0
+    },
+    {
+      "id": "inv-018",
+      "file": "inv-018.pdf",
+      "kind": "pdf",
+      "layout": "modern",
+      "supplier": "ColorCoat Paints",
+      "printed_supplier": "ColorCoat Paints & Coatings",
+      "invoice_number": "CC 16573",
+      "invoice_date": "2026-12-17",
+      "printed_date": "Dec 17, 2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Gloss Enamel Black 1L, standard grade",
+          "supplier_code": null,
+          "quantity": 2,
+          "unit_price": 5.03,
+          "line_total": 10.06,
+          "expected_sku": "PNT-ENM1"
+        },
+        {
+          "description": "Paint Roller 9in - each",
+          "supplier_code": null,
+          "quantity": 24,
+          "unit_price": 2.43,
+          "line_total": 58.32,
+          "expected_sku": "RLR-009"
+        },
+        {
+          "description": "Emulsion Paint White 4L, standard grade",
+          "supplier_code": null,
+          "quantity": 6,
+          "unit_price": 11.68,
+          "line_total": 70.08,
+          "expected_sku": "PNT-WHT4"
+        },
+        {
+          "description": "Paint Brush 2in, standard grade",
+          "supplier_code": null,
+          "quantity": 100,
+          "unit_price": 0.92,
+          "line_total": 92.0,
+          "expected_sku": "BRS-050"
+        },
+        {
+          "description": "Emulsion Paint White 20L - each",
+          "supplier_code": null,
+          "quantity": 5,
+          "unit_price": 42.15,
+          "line_total": 210.75,
+          "expected_sku": "PNT-WHT20"
+        },
+        {
+          "description": "Delivery charge",
+          "supplier_code": null,
+          "quantity": 1,
+          "unit_price": 12.5,
+          "line_total": 12.5,
+          "expected_sku": null
+        }
+      ],
+      "subtotal": 453.71,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "total": 453.71
+    },
+    {
+      "id": "inv-019",
+      "file": "inv-019.pdf",
+      "kind": "pdf",
+      "layout": "modern",
+      "supplier": "Volt Electrical Co.",
+      "printed_supplier": "Volt Electrical Company",
+      "invoice_number": "V003824",
+      "invoice_date": "2026-11-15",
+      "printed_date": "2026-11-15",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "LED Lamp 9W",
+          "supplier_code": "VE-53254",
+          "quantity": 30,
+          "unit_price": 0.95,
+          "line_total": 28.5,
+          "expected_sku": "LED-09W"
+        },
+        {
+          "description": "MCB 16A",
+          "supplier_code": "VE-87690",
+          "quantity": 25,
+          "unit_price": 2.89,
+          "line_total": 72.25,
+          "expected_sku": "MCB-16A"
+        },
+        {
+          "description": "Switch Plate 1-Gang",
+          "supplier_code": "VE-82399",
+          "quantity": 30,
+          "unit_price": 0.84,
+          "line_total": 25.2,
+          "expected_sku": "SWT-1G"
+        },
+        {
+          "description": "Elec. Wire 2.5mm 100m",
+          "supplier_code": "VE-24199",
+          "quantity": 30,
+          "unit_price": 38.37,
+          "line_total": 1151.1,
+          "expected_sku": "CBL-25"
+        }
+      ],
+      "subtotal": 1277.05,
+      "tax_rate": 0.05,
+      "tax": 63.85,
+      "total": 1340.9
+    },
+    {
+      "id": "inv-020",
+      "file": "inv-020.pdf",
+      "kind": "pdf",
+      "layout": "modern",
+      "supplier": "Volt Electrical Co.",
+      "printed_supplier": "Volt Electrical Company",
+      "invoice_number": "V086328",
+      "invoice_date": "2026-12-16",
+      "printed_date": "2026-12-16",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "LED Lamp 9W",
+          "supplier_code": "VE-53254",
+          "quantity": 24,
+          "unit_price": 0.95,
+          "line_total": 22.8,
+          "expected_sku": "LED-09W"
+        },
+        {
+          "description": "Wall Outlet 13A",
+          "supplier_code": "VE-31352",
+          "quantity": 30,
+          "unit_price": 1.38,
+          "line_total": 41.4,
+          "expected_sku": "SKT-13A"
+        },
+        {
+          "description": "Switch Plate 1-Gang",
+          "supplier_code": "VE-82399",
+          "quantity": 25,
+          "unit_price": 0.83,
+          "line_total": 20.75,
+          "expected_sku": "SWT-1G"
+        },
+        {
+          "description": "Elec. Wire 1.5mm 100m",
+          "supplier_code": "VE-94884",
+          "quantity": 100,
+          "unit_price": 25.36,
+          "line_total": 2536.0,
+          "expected_sku": "CBL-15"
+        },
+        {
+          "description": "Elec. Wire 2.5mm 100m",
+          "supplier_code": "VE-24199",
+          "quantity": 12,
+          "unit_price": 38.12,
+          "line_total": 457.44,
+          "expected_sku": "CBL-25"
+        },
+        {
+          "description": "PVC Insulating Tape",
+          "supplier_code": "VE-15225",
+          "quantity": 50,
+          "unit_price": 0.31,
+          "line_total": 15.5,
+          "expected_sku": "INS-TAP"
+        },
+        {
+          "description": "MCB 16A",
+          "supplier_code": "VE-87690",
+          "quantity": 25,
+          "unit_price": 2.92,
+          "line_total": 73.0,
+          "expected_sku": "MCB-16A"
+        }
+      ],
+      "subtotal": 3166.89,
+      "tax_rate": 0.08,
+      "tax": 253.35,
+      "total": 3420.24
+    },
+    {
+      "id": "inv-021",
+      "file": "inv-021.pdf",
+      "kind": "pdf",
+      "layout": "compact",
+      "supplier": "BuildRight Distributors",
+      "printed_supplier": "BuildRight Distributors Ltd",
+      "invoice_number": "INV-2026-24728",
+      "invoice_date": "2026-11-30",
+      "printed_date": "2026-11-30",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "River Sand 25kg",
+          "supplier_code": "SND-001",
+          "quantity": 25,
+          "unit_price": 2.16,
+          "line_total": 54.0,
+          "expected_sku": "SND-001"
+        },
+        {
+          "description": "Steel Rebar 10mm x 6m",
+          "supplier_code": "RBR-010",
+          "quantity": 20,
+          "unit_price": 6.83,
+          "line_total": 136.6,
+          "expected_sku": "RBR-010"
+        },
+        {
+          "description": "Portland Cement 50kg",
+          "supplier_code": "CEM-001",
+          "quantity": 24,
+          "unit_price": 7.13,
+          "line_total": 171.12,
+          "expected_sku": "CEM-001"
+        },
+        {
+          "description": "Plywood Sheet 12mm",
+          "supplier_code": "PLY-012",
+          "quantity": 5,
+          "unit_price": 18.36,
+          "line_total": 91.8,
+          "expected_sku": "PLY-012"
+        },
+        {
+          "description": "Red Clay Brick",
+          "supplier_code": "BRK-001",
+          "quantity": 40,
+          "unit_price": 0.32,
+          "line_total": 12.8,
+          "expected_sku": "BRK-001"
+        },
+        {
+          "description": "Wire Nails 50mm 1kg",
+          "supplier_code": "NLS-050",
+          "quantity": 10,
+          "unit_price": 1.73,
+          "line_total": 17.3,
+          "expected_sku": "NLS-050"
+        }
+      ],
+      "subtotal": 483.62,
+      "tax_rate": 0.15,
+      "tax": 72.54,
+      "total": 556.16
+    },
+    {
+      "id": "inv-022",
+      "file": "inv-022.pdf",
+      "kind": "pdf",
+      "layout": "compact",
+      "supplier": "ToolMaster Wholesale",
+      "printed_supplier": "TOOLMASTER WHOLESALE INC.",
+      "invoice_number": "TM-67811",
+      "invoice_date": "2026-11-15",
+      "printed_date": "15 November 2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "GRINDER ANGLE 115MM",
+          "supplier_code": "TM-23431",
+          "quantity": 5,
+          "unit_price": 31.26,
+          "line_total": 156.3,
+          "expected_sku": "GRD-115"
+        },
+        {
+          "description": "TAPE MEASURING 5M",
+          "supplier_code": "TM-59385",
+          "quantity": 10,
+          "unit_price": 2.27,
+          "line_total": 22.7,
+          "expected_sku": "TAP-005"
+        },
+        {
+          "description": "BIT DRILL SET 13PC",
+          "supplier_code": "TM-13321",
+          "quantity": 10,
+          "unit_price": 6.29,
+          "line_total": 62.9,
+          "expected_sku": "DBT-SET"
+        },
+        {
+          "description": "HAMMER CLAW 16OZ",
+          "supplier_code": "TM-87324",
+          "quantity": 12,
+          "unit_price": 6.58,
+          "line_total": 78.96,
+          "expected_sku": "HAM-016"
+        },
+        {
+          "description": "DRILL CORDLESS 18V",
+          "supplier_code": "TM-30578",
+          "quantity": 10,
+          "unit_price": 49.44,
+          "line_total": 494.4,
+          "expected_sku": "DRL-18V"
+        },
+        {
+          "description": "DISC CUTTING 115MM",
+          "supplier_code": "TM-26147",
+          "quantity": 5,
+          "unit_price": 0.6,
+          "line_total": 3.0,
+          "expected_sku": "CUT-115"
+        },
+        {
+          "description": "MASK DUST N95",
+          "supplier_code": "TM-37423",
+          "quantity": 100,
+          "unit_price": 0.54,
+          "line_total": 54.0,
+          "expected_sku": "MSK-N95"
+        },
+        {
+          "description": "Fuel surcharge",
+          "supplier_code": null,
+          "quantity": 1,
+          "unit_price": 4.75,
+          "line_total": 4.75,
+          "expected_sku": null
+        }
+      ],
+      "subtotal": 877.01,
+      "tax_rate": 0.1,
+      "tax": 87.7,
+      "total": 964.71
+    },
+    {
+      "id": "inv-023",
+      "file": "inv-023.pdf",
+      "kind": "pdf",
+      "layout": "compact",
+      "supplier": "ToolMaster Wholesale",
+      "printed_supplier": "TOOLMASTER WHOLESALE INC.",
+      "invoice_number": "TM-85006",
+      "invoice_date": "2026-11-11",
+      "printed_date": "11 November 2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "SET SCREWDRIVER 6PC",
+          "supplier_code": "TM-42369",
+          "quantity": 10,
+          "unit_price": 5.32,
+          "line_total": 53.2,
+          "expected_sku": "SCR-SET"
+        },
+        {
+          "description": "MASK DUST N95",
+          "supplier_code": "TM-37423",
+          "quantity": 5,
+          "unit_price": 0.56,
+          "line_total": 2.8,
+          "expected_sku": "MSK-N95"
+        },
+        {
+          "description": "TAPE MEASURING 5M",
+          "supplier_code": "TM-59385",
+          "quantity": 20,
+          "unit_price": 2.25,
+          "line_total": 45.0,
+          "expected_sku": "TAP-005"
+        },
+        {
+          "description": "BOLT HEX M10 WITH NUT",
+          "supplier_code": "TM-10227",
+          "quantity": 24,
+          "unit_price": 0.22,
+          "line_total": 5.28,
+          "expected_sku": "BLT-M10"
+        },
+        {
+          "description": "GRINDER ANGLE 115MM",
+          "supplier_code": "TM-23431",
+          "quantity": 24,
+          "unit_price": 30.73,
+          "line_total": 737.52,
+          "expected_sku": "GRD-115"
+        },
+        {
+          "description": "DRILL CORDLESS 18V",
+          "supplier_code": "TM-30578",
+          "quantity": 30,
+          "unit_price": 47.1,
+          "line_total": 1413.0,
+          "expected_sku": "DRL-18V"
+        }
+      ],
+      "subtotal": 2256.8,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "total": 2256.8
+    },
+    {
+      "id": "inv-024",
+      "file": "inv-024.pdf",
+      "kind": "pdf",
+      "layout": "compact",
+      "supplier": "FlowLine Plumbing Supply",
+      "printed_supplier": "FlowLine Plumbing Supply Co.",
+      "invoice_number": "FL/2026/78677",
+      "invoice_date": "2026-12-10",
+      "printed_date": "10-Dec-2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "PVC Elb 20mm",
+          "supplier_code": "ELB-020",
+          "quantity": 12,
+          "unit_price": 0.18,
+          "line_total": 2.16,
+          "expected_sku": "ELB-020"
+        },
+        {
+          "description": "PTFE Thrd Sl Tp",
+          "supplier_code": "TFL-TAP",
+          "quantity": 12,
+          "unit_price": 0.24,
+          "line_total": 2.88,
+          "expected_sku": "TFL-TAP"
+        },
+        {
+          "description": "PVC Pp 20mm x 3m",
+          "supplier_code": "PVC-020",
+          "quantity": 10,
+          "unit_price": 1.6,
+          "line_total": 16.0,
+          "expected_sku": "PVC-020"
+        },
+        {
+          "description": "PVC Solv Cmt 125ml",
+          "supplier_code": "SOL-125",
+          "quantity": 12,
+          "unit_price": 1.32,
+          "line_total": 15.84,
+          "expected_sku": "SOL-125"
+        },
+        {
+          "description": "PVC Pp 50mm x 3m",
+          "supplier_code": "PVC-050",
+          "quantity": 25,
+          "unit_price": 3.99,
+          "line_total": 99.75,
+          "expected_sku": "PVC-050"
+        }
+      ],
+      "subtotal": 136.63,
+      "tax_rate": 0.15,
+      "tax": 20.49,
+      "total": 157.12
+    },
+    {
+      "id": "inv-025",
+      "file": "inv-025.pdf",
+      "kind": "pdf",
+      "layout": "compact",
+      "supplier": "Volt Electrical Co.",
+      "printed_supplier": "Volt Electrical Company",
+      "invoice_number": "V072922",
+      "invoice_date": "2026-12-12",
+      "printed_date": "2026-12-12",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Elec. Wire 1.5mm 100m",
+          "supplier_code": "VE-94884",
+          "quantity": 40,
+          "unit_price": 25.39,
+          "line_total": 1015.6,
+          "expected_sku": "CBL-15"
+        },
+        {
+          "description": "Elec. Wire 2.5mm 100m",
+          "supplier_code": "VE-24199",
+          "quantity": 10,
+          "unit_price": 37.73,
+          "line_total": 377.3,
+          "expected_sku": "CBL-25"
+        },
+        {
+          "description": "Switch Plate 1-Gang",
+          "supplier_code": "VE-82399",
+          "quantity": 100,
+          "unit_price": 0.84,
+          "line_total": 84.0,
+          "expected_sku": "SWT-1G"
+        },
+        {
+          "description": "Fuel surcharge",
+          "supplier_code": null,
+          "quantity": 1,
+          "unit_price": 4.75,
+          "line_total": 4.75,
+          "expected_sku": null
+        }
+      ],
+      "subtotal": 1481.65,
+      "tax_rate": 0.1,
+      "tax": 148.17,
+      "total": 1629.82
+    },
+    {
+      "id": "inv-026",
+      "file": "inv-026.pdf",
+      "kind": "pdf",
+      "layout": "compact",
+      "supplier": "Volt Electrical Co.",
+      "printed_supplier": "Volt Electrical Company",
+      "invoice_number": "V022164",
+      "invoice_date": "2026-12-05",
+      "printed_date": "2026-12-05",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "PVC Insulating Tape",
+          "supplier_code": "VE-15225",
+          "quantity": 100,
+          "unit_price": 0.3,
+          "line_total": 30.0,
+          "expected_sku": "INS-TAP"
+        },
+        {
+          "description": "Switch Plate 1-Gang",
+          "supplier_code": "VE-82399",
+          "quantity": 10,
+          "unit_price": 0.86,
+          "line_total": 8.6,
+          "expected_sku": "SWT-1G"
+        },
+        {
+          "description": "Wall Outlet 13A",
+          "supplier_code": "VE-31352",
+          "quantity": 10,
+          "unit_price": 1.43,
+          "line_total": 14.3,
+          "expected_sku": "SKT-13A"
+        }
+      ],
+      "subtotal": 52.9,
+      "tax_rate": 0.08,
+      "tax": 4.23,
+      "total": 57.13
+    },
+    {
+      "id": "inv-027",
+      "file": "inv-027.pdf",
+      "kind": "pdf",
+      "layout": "compact",
+      "supplier": "ColorCoat Paints",
+      "printed_supplier": "ColorCoat Paints & Coatings",
+      "invoice_number": "CC 19152",
+      "invoice_date": "2026-12-03",
+      "printed_date": "Dec 3, 2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Paint Brush 2in (trade)",
+          "supplier_code": null,
+          "quantity": 30,
+          "unit_price": 0.89,
+          "line_total": 26.7,
+          "expected_sku": "BRS-050"
+        },
+        {
+          "description": "Paint Roller 9in, standard grade",
+          "supplier_code": null,
+          "quantity": 40,
+          "unit_price": 2.36,
+          "line_total": 94.4,
+          "expected_sku": "RLR-009"
+        },
+        {
+          "description": "Gloss Enamel Black 1L \u2014 retail pack",
+          "supplier_code": null,
+          "quantity": 7,
+          "unit_price": 5.07,
+          "line_total": 35.49,
+          "expected_sku": "PNT-ENM1"
+        },
+        {
+          "description": "Emulsion Paint White 20L (trade)",
+          "supplier_code": null,
+          "quantity": 5,
+          "unit_price": 41.13,
+          "line_total": 205.65,
+          "expected_sku": "PNT-WHT20"
+        },
+        {
+          "description": "Wall Primer 4L - each",
+          "supplier_code": null,
+          "quantity": 8,
+          "unit_price": 8.78,
+          "line_total": 70.24,
+          "expected_sku": "PRM-004"
+        }
+      ],
+      "subtotal": 432.48,
+      "tax_rate": 0.1,
+      "tax": 43.25,
+      "total": 475.73
+    },
+    {
+      "id": "inv-028",
+      "file": "inv-028.pdf",
+      "kind": "pdf",
+      "layout": "compact",
+      "supplier": "Volt Electrical Co.",
+      "printed_supplier": "Volt Electrical Company",
+      "invoice_number": "V001478",
+      "invoice_date": "2026-12-08",
+      "printed_date": "2026-12-08",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Switch Plate 1-Gang",
+          "supplier_code": "VE-82399",
+          "quantity": 24,
+          "unit_price": 0.85,
+          "line_total": 20.4,
+          "expected_sku": "SWT-1G"
+        },
+        {
+          "description": "Elec. Wire 1.5mm 100m",
+          "supplier_code": "VE-94884",
+          "quantity": 30,
+          "unit_price": 25.84,
+          "line_total": 775.2,
+          "expected_sku": "CBL-15"
+        },
+        {
+          "description": "PVC Insulating Tape",
+          "supplier_code": "VE-15225",
+          "quantity": 50,
+          "unit_price": 0.3,
+          "line_total": 15.0,
+          "expected_sku": "INS-TAP"
+        },
+        {
+          "description": "MCB 16A",
+          "supplier_code": "VE-87690",
+          "quantity": 30,
+          "unit_price": 2.87,
+          "line_total": 86.1,
+          "expected_sku": "MCB-16A"
+        },
+        {
+          "description": "LED Lamp 9W",
+          "supplier_code": "VE-53254",
+          "quantity": 40,
+          "unit_price": 0.97,
+          "line_total": 38.8,
+          "expected_sku": "LED-09W"
+        },
+        {
+          "description": "Elec. Wire 2.5mm 100m",
+          "supplier_code": "VE-24199",
+          "quantity": 50,
+          "unit_price": 38.04,
+          "line_total": 1902.0,
+          "expected_sku": "CBL-25"
+        },
+        {
+          "description": "Wall Outlet 13A",
+          "supplier_code": "VE-31352",
+          "quantity": 30,
+          "unit_price": 1.39,
+          "line_total": 41.7,
+          "expected_sku": "SKT-13A"
+        }
+      ],
+      "subtotal": 2879.2,
+      "tax_rate": 0.1,
+      "tax": 287.92,
+      "total": 3167.12
+    },
+    {
+      "id": "inv-029",
+      "file": "inv-029.pdf",
+      "kind": "pdf",
+      "layout": "compact",
+      "supplier": "ColorCoat Paints",
+      "printed_supplier": "ColorCoat Paints & Coatings",
+      "invoice_number": "CC 79540",
+      "invoice_date": "2026-12-06",
+      "printed_date": "Dec 6, 2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Paint Roller 9in - each",
+          "supplier_code": null,
+          "quantity": 40,
+          "unit_price": 2.38,
+          "line_total": 95.2,
+          "expected_sku": "RLR-009"
+        },
+        {
+          "description": "Gloss Enamel Black 1L, standard grade",
+          "supplier_code": null,
+          "quantity": 5,
+          "unit_price": 5.14,
+          "line_total": 25.7,
+          "expected_sku": "PNT-ENM1"
+        },
+        {
+          "description": "Emulsion Paint White 20L (trade)",
+          "supplier_code": null,
+          "quantity": 7,
+          "unit_price": 40.78,
+          "line_total": 285.46,
+          "expected_sku": "PNT-WHT20"
+        },
+        {
+          "description": "Wall Primer 4L, standard grade",
+          "supplier_code": null,
+          "quantity": 9,
+          "unit_price": 8.91,
+          "line_total": 80.19,
+          "expected_sku": "PRM-004"
+        },
+        {
+          "description": "Paint Brush 2in (trade)",
+          "supplier_code": null,
+          "quantity": 10,
+          "unit_price": 0.9,
+          "line_total": 9.0,
+          "expected_sku": "BRS-050"
+        },
+        {
+          "description": "Emulsion Paint White 4L - each",
+          "supplier_code": null,
+          "quantity": 10,
+          "unit_price": 11.69,
+          "line_total": 116.9,
+          "expected_sku": "PNT-WHT4"
+        },
+        {
+          "description": "Delivery charge",
+          "supplier_code": null,
+          "quantity": 1,
+          "unit_price": 12.5,
+          "line_total": 12.5,
+          "expected_sku": null
+        }
+      ],
+      "subtotal": 624.95,
+      "tax_rate": 0.1,
+      "tax": 62.5,
+      "total": 687.45
+    },
+    {
+      "id": "inv-030",
+      "file": "inv-030.pdf",
+      "kind": "pdf",
+      "layout": "compact",
+      "supplier": "ToolMaster Wholesale",
+      "printed_supplier": "TOOLMASTER WHOLESALE INC.",
+      "invoice_number": "TM-04912",
+      "invoice_date": "2026-12-03",
+      "printed_date": "3 December 2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "PLIERS COMBINATION 8IN",
+          "supplier_code": "TM-93662",
+          "quantity": 12,
+          "unit_price": 3.81,
+          "line_total": 45.72,
+          "expected_sku": "PLR-008"
+        },
+        {
+          "description": "SET SCREWDRIVER 6PC",
+          "supplier_code": "TM-42369",
+          "quantity": 6,
+          "unit_price": 5.54,
+          "line_total": 33.24,
+          "expected_sku": "SCR-SET"
+        },
+        {
+          "description": "SCREWS WOOD 40MM 100PC",
+          "supplier_code": "TM-23051",
+          "quantity": 2,
+          "unit_price": 1.86,
+          "line_total": 3.72,
+          "expected_sku": "SCW-040"
+        },
+        {
+          "description": "GRINDER ANGLE 115MM",
+          "supplier_code": "TM-23431",
+          "quantity": 50,
+          "unit_price": 31.91,
+          "line_total": 1595.5,
+          "expected_sku": "GRD-115"
+        },
+        {
+          "description": "DISC CUTTING 115MM",
+          "supplier_code": "TM-26147",
+          "quantity": 40,
+          "unit_price": 0.61,
+          "line_total": 24.4,
+          "expected_sku": "CUT-115"
+        },
+        {
+          "description": "GLOVES WORK",
+          "supplier_code": "TM-84346",
+          "quantity": 7,
+          "unit_price": 1.19,
+          "line_total": 8.33,
+          "expected_sku": "GLV-WRK"
+        },
+        {
+          "description": "PLUGS WALL 8MM 100PC",
+          "supplier_code": "TM-19100",
+          "quantity": 7,
+          "unit_price": 1.11,
+          "line_total": 7.77,
+          "expected_sku": "ANC-008"
+        }
+      ],
+      "subtotal": 1718.68,
+      "tax_rate": 0.08,
+      "tax": 137.49,
+      "total": 1856.17
+    },
+    {
+      "id": "inv-031",
+      "file": "inv-031.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "FlowLine Plumbing Supply",
+      "printed_supplier": "FlowLine Plumbing Supply Co.",
+      "invoice_number": "FL/2026/76350",
+      "invoice_date": "2026-12-06",
+      "printed_date": "06-Dec-2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "PVC Pp 50mm x 3m",
+          "supplier_code": "PVC-050",
+          "quantity": 24,
+          "unit_price": 4.18,
+          "line_total": 100.32,
+          "expected_sku": "PVC-050"
+        },
+        {
+          "description": "Brs Bib Tap 1/2in",
+          "supplier_code": "TAP-BRS",
+          "quantity": 40,
+          "unit_price": 3.63,
+          "line_total": 145.2,
+          "expected_sku": "TAP-BRS"
+        },
+        {
+          "description": "PVC Elb 20mm",
+          "supplier_code": "ELB-020",
+          "quantity": 24,
+          "unit_price": 0.18,
+          "line_total": 4.32,
+          "expected_sku": "ELB-020"
+        }
+      ],
+      "subtotal": 249.84,
+      "tax_rate": 0.08,
+      "tax": 19.99,
+      "total": 269.83
+    },
+    {
+      "id": "inv-032",
+      "file": "inv-032.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "Volt Electrical Co.",
+      "printed_supplier": "Volt Electrical Company",
+      "invoice_number": "V066689",
+      "invoice_date": "2026-11-22",
+      "printed_date": "2026-11-22",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "LED Lamp 9W",
+          "supplier_code": "VE-53254",
+          "quantity": 25,
+          "unit_price": 0.96,
+          "line_total": 24.0,
+          "expected_sku": "LED-09W"
+        },
+        {
+          "description": "Switch Plate 1-Gang",
+          "supplier_code": "VE-82399",
+          "quantity": 25,
+          "unit_price": 0.83,
+          "line_total": 20.75,
+          "expected_sku": "SWT-1G"
+        },
+        {
+          "description": "Wall Outlet 13A",
+          "supplier_code": "VE-31352",
+          "quantity": 50,
+          "unit_price": 1.43,
+          "line_total": 71.5,
+          "expected_sku": "SKT-13A"
+        },
+        {
+          "description": "Elec. Wire 2.5mm 100m",
+          "supplier_code": "VE-24199",
+          "quantity": 12,
+          "unit_price": 38.59,
+          "line_total": 463.08,
+          "expected_sku": "CBL-25"
+        },
+        {
+          "description": "MCB 16A",
+          "supplier_code": "VE-87690",
+          "quantity": 50,
+          "unit_price": 2.9,
+          "line_total": 145.0,
+          "expected_sku": "MCB-16A"
+        },
+        {
+          "description": "Elec. Wire 1.5mm 100m",
+          "supplier_code": "VE-94884",
+          "quantity": 30,
+          "unit_price": 26.2,
+          "line_total": 786.0,
+          "expected_sku": "CBL-15"
+        },
+        {
+          "description": "PVC Insulating Tape",
+          "supplier_code": "VE-15225",
+          "quantity": 100,
+          "unit_price": 0.31,
+          "line_total": 31.0,
+          "expected_sku": "INS-TAP"
+        },
+        {
+          "description": "Delivery charge",
+          "supplier_code": null,
+          "quantity": 1,
+          "unit_price": 12.5,
+          "line_total": 12.5,
+          "expected_sku": null
+        }
+      ],
+      "subtotal": 1553.83,
+      "tax_rate": 0.05,
+      "tax": 77.69,
+      "total": 1631.52
+    },
+    {
+      "id": "inv-033",
+      "file": "inv-033.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "ColorCoat Paints",
+      "printed_supplier": "ColorCoat Paints & Coatings",
+      "invoice_number": "CC 54352",
+      "invoice_date": "2026-12-10",
+      "printed_date": "Dec 10, 2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Wall Primer 4L (trade)",
+          "supplier_code": null,
+          "quantity": 4,
+          "unit_price": 8.96,
+          "line_total": 35.84,
+          "expected_sku": "PRM-004"
+        },
+        {
+          "description": "Emulsion Paint White 20L - each",
+          "supplier_code": null,
+          "quantity": 4,
+          "unit_price": 41.07,
+          "line_total": 164.28,
+          "expected_sku": "PNT-WHT20"
+        },
+        {
+          "description": "Gloss Enamel Black 1L, standard grade",
+          "supplier_code": null,
+          "quantity": 12,
+          "unit_price": 5.21,
+          "line_total": 62.52,
+          "expected_sku": "PNT-ENM1"
+        },
+        {
+          "description": "Paint Brush 2in (trade)",
+          "supplier_code": null,
+          "quantity": 24,
+          "unit_price": 0.92,
+          "line_total": 22.08,
+          "expected_sku": "BRS-050"
+        },
+        {
+          "description": "Paint Roller 9in, standard grade",
+          "supplier_code": null,
+          "quantity": 12,
+          "unit_price": 2.37,
+          "line_total": 28.44,
+          "expected_sku": "RLR-009"
+        },
+        {
+          "description": "Emulsion Paint White 4L (trade)",
+          "supplier_code": null,
+          "quantity": 4,
+          "unit_price": 11.47,
+          "line_total": 45.88,
+          "expected_sku": "PNT-WHT4"
+        }
+      ],
+      "subtotal": 359.04,
+      "tax_rate": 0.05,
+      "tax": 17.95,
+      "total": 376.99
+    },
+    {
+      "id": "inv-034",
+      "file": "inv-034.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "BuildRight Distributors",
+      "printed_supplier": "BuildRight Distributors Ltd",
+      "invoice_number": "INV-2026-92458",
+      "invoice_date": "2026-11-12",
+      "printed_date": "2026-11-12",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "River Sand 25kg",
+          "supplier_code": "SND-001",
+          "quantity": 10,
+          "unit_price": 2.1,
+          "line_total": 21.0,
+          "expected_sku": "SND-001"
+        },
+        {
+          "description": "Plywood Sheet 12mm",
+          "supplier_code": "PLY-012",
+          "quantity": 8,
+          "unit_price": 18.12,
+          "line_total": 144.96,
+          "expected_sku": "PLY-012"
+        },
+        {
+          "description": "Red Clay Brick",
+          "supplier_code": "BRK-001",
+          "quantity": 25,
+          "unit_price": 0.31,
+          "line_total": 7.75,
+          "expected_sku": "BRK-001"
+        },
+        {
+          "description": "Steel Rebar 10mm x 6m",
+          "supplier_code": "RBR-010",
+          "quantity": 50,
+          "unit_price": 6.61,
+          "line_total": 330.5,
+          "expected_sku": "RBR-010"
+        },
+        {
+          "description": "Delivery charge",
+          "supplier_code": null,
+          "quantity": 1,
+          "unit_price": 12.5,
+          "line_total": 12.5,
+          "expected_sku": null
+        }
+      ],
+      "subtotal": 516.71,
+      "tax_rate": 0.08,
+      "tax": 41.34,
+      "total": 558.05
+    },
+    {
+      "id": "inv-035",
+      "file": "inv-035.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "BuildRight Distributors",
+      "printed_supplier": "BuildRight Distributors Ltd",
+      "invoice_number": "INV-2026-48904",
+      "invoice_date": "2026-12-06",
+      "printed_date": "2026-12-06",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Plywood Sheet 12mm",
+          "supplier_code": "PLY-012",
+          "quantity": 8,
+          "unit_price": 18.68,
+          "line_total": 149.44,
+          "expected_sku": "PLY-012"
+        },
+        {
+          "description": "River Sand 25kg",
+          "supplier_code": "SND-001",
+          "quantity": 20,
+          "unit_price": 2.14,
+          "line_total": 42.8,
+          "expected_sku": "SND-001"
+        },
+        {
+          "description": "Portland Cement 50kg",
+          "supplier_code": "CEM-001",
+          "quantity": 12,
+          "unit_price": 7.09,
+          "line_total": 85.08,
+          "expected_sku": "CEM-001"
+        }
+      ],
+      "subtotal": 277.32,
+      "tax_rate": 0.1,
+      "tax": 27.73,
+      "total": 305.05
+    },
+    {
+      "id": "inv-036",
+      "file": "inv-036.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "FlowLine Plumbing Supply",
+      "printed_supplier": "FlowLine Plumbing Supply Co.",
+      "invoice_number": "FL/2026/22660",
+      "invoice_date": "2026-12-12",
+      "printed_date": "12-Dec-2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "PVC Elb 20mm",
+          "supplier_code": "ELB-020",
+          "quantity": 50,
+          "unit_price": 0.18,
+          "line_total": 9.0,
+          "expected_sku": "ELB-020"
+        },
+        {
+          "description": "PVC Pp 20mm x 3m",
+          "supplier_code": "PVC-020",
+          "quantity": 10,
+          "unit_price": 1.64,
+          "line_total": 16.4,
+          "expected_sku": "PVC-020"
+        },
+        {
+          "description": "PVC Solv Cmt 125ml",
+          "supplier_code": "SOL-125",
+          "quantity": 5,
+          "unit_price": 1.32,
+          "line_total": 6.6,
+          "expected_sku": "SOL-125"
+        },
+        {
+          "description": "Brs Bib Tap 1/2in",
+          "supplier_code": "TAP-BRS",
+          "quantity": 10,
+          "unit_price": 3.76,
+          "line_total": 37.6,
+          "expected_sku": "TAP-BRS"
+        },
+        {
+          "description": "PTFE Thrd Sl Tp",
+          "supplier_code": "TFL-TAP",
+          "quantity": 25,
+          "unit_price": 0.25,
+          "line_total": 6.25,
+          "expected_sku": "TFL-TAP"
+        }
+      ],
+      "subtotal": 75.85,
+      "tax_rate": 0.05,
+      "tax": 3.79,
+      "total": 79.64
+    },
+    {
+      "id": "inv-037",
+      "file": "inv-037.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "BuildRight Distributors",
+      "printed_supplier": "BuildRight Distributors Ltd",
+      "invoice_number": "INV-2026-91612",
+      "invoice_date": "2026-12-16",
+      "printed_date": "2026-12-16",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "River Sand 25kg",
+          "supplier_code": "SND-001",
+          "quantity": 5,
+          "unit_price": 2.1,
+          "line_total": 10.5,
+          "expected_sku": "SND-001"
+        },
+        {
+          "description": "Red Clay Brick",
+          "supplier_code": "BRK-001",
+          "quantity": 40,
+          "unit_price": 0.33,
+          "line_total": 13.2,
+          "expected_sku": "BRK-001"
+        },
+        {
+          "description": "Plywood Sheet 12mm",
+          "supplier_code": "PLY-012",
+          "quantity": 7,
+          "unit_price": 18.49,
+          "line_total": 129.43,
+          "expected_sku": "PLY-012"
+        },
+        {
+          "description": "Steel Rebar 10mm x 6m",
+          "supplier_code": "RBR-010",
+          "quantity": 12,
+          "unit_price": 6.64,
+          "line_total": 79.68,
+          "expected_sku": "RBR-010"
+        },
+        {
+          "description": "Wire Nails 50mm 1kg",
+          "supplier_code": "NLS-050",
+          "quantity": 4,
+          "unit_price": 1.71,
+          "line_total": 6.84,
+          "expected_sku": "NLS-050"
+        },
+        {
+          "description": "Portland Cement 50kg",
+          "supplier_code": "CEM-001",
+          "quantity": 25,
+          "unit_price": 7.18,
+          "line_total": 179.5,
+          "expected_sku": "CEM-001"
+        }
+      ],
+      "subtotal": 419.15,
+      "tax_rate": 0.15,
+      "tax": 62.87,
+      "total": 482.02
+    },
+    {
+      "id": "inv-038",
+      "file": "inv-038.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "BuildRight Distributors",
+      "printed_supplier": "BuildRight Distributors Ltd",
+      "invoice_number": "INV-2026-20167",
+      "invoice_date": "2026-12-18",
+      "printed_date": "2026-12-18",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Steel Rebar 10mm x 6m",
+          "supplier_code": "RBR-010",
+          "quantity": 5,
+          "unit_price": 6.63,
+          "line_total": 33.15,
+          "expected_sku": "RBR-010"
+        },
+        {
+          "description": "Red Clay Brick",
+          "supplier_code": "BRK-001",
+          "quantity": 5,
+          "unit_price": 0.31,
+          "line_total": 1.55,
+          "expected_sku": "BRK-001"
+        },
+        {
+          "description": "Portland Cement 50kg",
+          "supplier_code": "CEM-001",
+          "quantity": 40,
+          "unit_price": 7.23,
+          "line_total": 289.2,
+          "expected_sku": "CEM-001"
+        },
+        {
+          "description": "River Sand 25kg",
+          "supplier_code": "SND-001",
+          "quantity": 30,
+          "unit_price": 2.14,
+          "line_total": 64.2,
+          "expected_sku": "SND-001"
+        },
+        {
+          "description": "Plywood Sheet 12mm",
+          "supplier_code": "PLY-012",
+          "quantity": 11,
+          "unit_price": 19.01,
+          "line_total": 209.11,
+          "expected_sku": "PLY-012"
+        }
+      ],
+      "subtotal": 597.21,
+      "tax_rate": 0.15,
+      "tax": 89.58,
+      "total": 686.79
+    },
+    {
+      "id": "inv-039",
+      "file": "inv-039.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "FlowLine Plumbing Supply",
+      "printed_supplier": "FlowLine Plumbing Supply Co.",
+      "invoice_number": "FL/2026/96102",
+      "invoice_date": "2026-12-12",
+      "printed_date": "12-Dec-2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "PVC Pp 20mm x 3m",
+          "supplier_code": "PVC-020",
+          "quantity": 24,
+          "unit_price": 1.55,
+          "line_total": 37.2,
+          "expected_sku": "PVC-020"
+        },
+        {
+          "description": "PTFE Thrd Sl Tp",
+          "supplier_code": "TFL-TAP",
+          "quantity": 5,
+          "unit_price": 0.25,
+          "line_total": 1.25,
+          "expected_sku": "TFL-TAP"
+        },
+        {
+          "description": "Pallet deposit",
+          "supplier_code": null,
+          "quantity": 1,
+          "unit_price": 15.0,
+          "line_total": 15.0,
+          "expected_sku": null
+        }
+      ],
+      "subtotal": 53.45,
+      "tax_rate": 0.15,
+      "tax": 8.02,
+      "total": 61.47
+    },
+    {
+      "id": "inv-040",
+      "file": "inv-040.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "ToolMaster Wholesale",
+      "printed_supplier": "TOOLMASTER WHOLESALE INC.",
+      "invoice_number": "TM-62531",
+      "invoice_date": "2026-11-12",
+      "printed_date": "12 November 2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "BIT DRILL SET 13PC",
+          "supplier_code": "TM-13321",
+          "quantity": 9,
+          "unit_price": 6.27,
+          "line_total": 56.43,
+          "expected_sku": "DBT-SET"
+        },
+        {
+          "description": "WRENCH ADJUSTABLE 10IN",
+          "supplier_code": "TM-31601",
+          "quantity": 30,
+          "unit_price": 4.72,
+          "line_total": 141.6,
+          "expected_sku": "WRN-ADJ"
+        },
+        {
+          "description": "DRILL CORDLESS 18V",
+          "supplier_code": "TM-30578",
+          "quantity": 25,
+          "unit_price": 47.77,
+          "line_total": 1194.25,
+          "expected_sku": "DRL-18V"
+        },
+        {
+          "description": "BOLT HEX M10 WITH NUT",
+          "supplier_code": "TM-10227",
+          "quantity": 40,
+          "unit_price": 0.22,
+          "line_total": 8.8,
+          "expected_sku": "BLT-M10"
+        },
+        {
+          "description": "Delivery charge",
+          "supplier_code": null,
+          "quantity": 1,
+          "unit_price": 12.5,
+          "line_total": 12.5,
+          "expected_sku": null
+        }
+      ],
+      "subtotal": 1413.58,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "total": 1413.58
+    },
+    {
+      "id": "inv-041",
+      "file": "inv-041.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "FlowLine Plumbing Supply",
+      "printed_supplier": "FlowLine Plumbing Supply Co.",
+      "invoice_number": "FL/2026/68258",
+      "invoice_date": "2026-11-11",
+      "printed_date": "11-Nov-2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Brs Bib Tap 1/2in",
+          "supplier_code": "TAP-BRS",
+          "quantity": 12,
+          "unit_price": 3.65,
+          "line_total": 43.8,
+          "expected_sku": "TAP-BRS"
+        },
+        {
+          "description": "PVC Pp 50mm x 3m",
+          "supplier_code": "PVC-050",
+          "quantity": 50,
+          "unit_price": 4.05,
+          "line_total": 202.5,
+          "expected_sku": "PVC-050"
+        },
+        {
+          "description": "PVC Solv Cmt 125ml",
+          "supplier_code": "SOL-125",
+          "quantity": 8,
+          "unit_price": 1.33,
+          "line_total": 10.64,
+          "expected_sku": "SOL-125"
+        }
+      ],
+      "subtotal": 256.94,
+      "tax_rate": 0.08,
+      "tax": 20.56,
+      "total": 277.5
+    },
+    {
+      "id": "inv-042",
+      "file": "inv-042.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "ColorCoat Paints",
+      "printed_supplier": "ColorCoat Paints & Coatings",
+      "invoice_number": "CC 35016",
+      "invoice_date": "2026-11-16",
+      "printed_date": "Nov 16, 2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Paint Brush 2in - each",
+          "supplier_code": null,
+          "quantity": 40,
+          "unit_price": 0.89,
+          "line_total": 35.6,
+          "expected_sku": "BRS-050"
+        },
+        {
+          "description": "Emulsion Paint White 4L \u2014 retail pack",
+          "supplier_code": null,
+          "quantity": 3,
+          "unit_price": 11.71,
+          "line_total": 35.13,
+          "expected_sku": "PNT-WHT4"
+        },
+        {
+          "description": "Emulsion Paint White 20L (trade)",
+          "supplier_code": null,
+          "quantity": 8,
+          "unit_price": 43.2,
+          "line_total": 345.6,
+          "expected_sku": "PNT-WHT20"
+        },
+        {
+          "description": "Fuel surcharge",
+          "supplier_code": null,
+          "quantity": 1,
+          "unit_price": 4.75,
+          "line_total": 4.75,
+          "expected_sku": null
+        }
+      ],
+      "subtotal": 421.08,
+      "tax_rate": 0.05,
+      "tax": 21.05,
+      "total": 442.13
+    },
+    {
+      "id": "inv-043",
+      "file": "inv-043.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "BuildRight Distributors",
+      "printed_supplier": "BuildRight Distributors Ltd",
+      "invoice_number": "INV-2026-85353",
+      "invoice_date": "2026-12-07",
+      "printed_date": "2026-12-07",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Wire Nails 50mm 1kg",
+          "supplier_code": "NLS-050",
+          "quantity": 9,
+          "unit_price": 1.71,
+          "line_total": 15.39,
+          "expected_sku": "NLS-050"
+        },
+        {
+          "description": "Plywood Sheet 12mm",
+          "supplier_code": "PLY-012",
+          "quantity": 2,
+          "unit_price": 18.34,
+          "line_total": 36.68,
+          "expected_sku": "PLY-012"
+        },
+        {
+          "description": "Portland Cement 50kg",
+          "supplier_code": "CEM-001",
+          "quantity": 40,
+          "unit_price": 7.35,
+          "line_total": 294.0,
+          "expected_sku": "CEM-001"
+        }
+      ],
+      "subtotal": 346.07,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "total": 346.07
+    },
+    {
+      "id": "inv-044",
+      "file": "inv-044.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "BuildRight Distributors",
+      "printed_supplier": "BuildRight Distributors Ltd",
+      "invoice_number": "INV-2026-71855",
+      "invoice_date": "2026-12-09",
+      "printed_date": "2026-12-09",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Wire Nails 50mm 1kg",
+          "supplier_code": "NLS-050",
+          "quantity": 5,
+          "unit_price": 1.65,
+          "line_total": 8.25,
+          "expected_sku": "NLS-050"
+        },
+        {
+          "description": "Portland Cement 50kg",
+          "supplier_code": "CEM-001",
+          "quantity": 100,
+          "unit_price": 7.26,
+          "line_total": 726.0,
+          "expected_sku": "CEM-001"
+        },
+        {
+          "description": "Red Clay Brick",
+          "supplier_code": "BRK-001",
+          "quantity": 40,
+          "unit_price": 0.33,
+          "line_total": 13.2,
+          "expected_sku": "BRK-001"
+        },
+        {
+          "description": "Pallet deposit",
+          "supplier_code": null,
+          "quantity": 1,
+          "unit_price": 15.0,
+          "line_total": 15.0,
+          "expected_sku": null
+        }
+      ],
+      "subtotal": 762.45,
+      "tax_rate": 0.15,
+      "tax": 114.37,
+      "total": 876.82
+    },
+    {
+      "id": "inv-045",
+      "file": "inv-045.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "FlowLine Plumbing Supply",
+      "printed_supplier": "FlowLine Plumbing Supply Co.",
+      "invoice_number": "FL/2026/11814",
+      "invoice_date": "2026-11-14",
+      "printed_date": "14-Nov-2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "PTFE Thrd Sl Tp",
+          "supplier_code": "TFL-TAP",
+          "quantity": 20,
+          "unit_price": 0.25,
+          "line_total": 5.0,
+          "expected_sku": "TFL-TAP"
+        },
+        {
+          "description": "PVC Elb 20mm",
+          "supplier_code": "ELB-020",
+          "quantity": 40,
+          "unit_price": 0.18,
+          "line_total": 7.2,
+          "expected_sku": "ELB-020"
+        },
+        {
+          "description": "Fuel surcharge",
+          "supplier_code": null,
+          "quantity": 1,
+          "unit_price": 4.75,
+          "line_total": 4.75,
+          "expected_sku": null
+        }
+      ],
+      "subtotal": 16.95,
+      "tax_rate": 0.1,
+      "tax": 1.7,
+      "total": 18.65
+    },
+    {
+      "id": "inv-046",
+      "file": "inv-046.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "ToolMaster Wholesale",
+      "printed_supplier": "TOOLMASTER WHOLESALE INC.",
+      "invoice_number": "TM-67840",
+      "invoice_date": "2026-11-13",
+      "printed_date": "13 November 2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "DISC CUTTING 115MM",
+          "supplier_code": "TM-26147",
+          "quantity": 25,
+          "unit_price": 0.6,
+          "line_total": 15.0,
+          "expected_sku": "CUT-115"
+        },
+        {
+          "description": "WRENCH ADJUSTABLE 10IN",
+          "supplier_code": "TM-31601",
+          "quantity": 12,
+          "unit_price": 4.79,
+          "line_total": 57.48,
+          "expected_sku": "WRN-ADJ"
+        },
+        {
+          "description": "MASK DUST N95",
+          "supplier_code": "TM-37423",
+          "quantity": 5,
+          "unit_price": 0.54,
+          "line_total": 2.7,
+          "expected_sku": "MSK-N95"
+        }
+      ],
+      "subtotal": 75.18,
+      "tax_rate": 0.05,
+      "tax": 3.76,
+      "total": 78.94
+    },
+    {
+      "id": "inv-047",
+      "file": "inv-047.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "ToolMaster Wholesale",
+      "printed_supplier": "TOOLMASTER WHOLESALE INC.",
+      "invoice_number": "TM-32180",
+      "invoice_date": "2026-11-25",
+      "printed_date": "25 November 2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "GLOVES WORK",
+          "supplier_code": "TM-84346",
+          "quantity": 2,
+          "unit_price": 1.22,
+          "line_total": 2.44,
+          "expected_sku": "GLV-WRK"
+        },
+        {
+          "description": "DRILL CORDLESS 18V",
+          "supplier_code": "TM-30578",
+          "quantity": 10,
+          "unit_price": 49.34,
+          "line_total": 493.4,
+          "expected_sku": "DRL-18V"
+        },
+        {
+          "description": "TAPE MEASURING 5M",
+          "supplier_code": "TM-59385",
+          "quantity": 40,
+          "unit_price": 2.32,
+          "line_total": 92.8,
+          "expected_sku": "TAP-005"
+        },
+        {
+          "description": "BIT DRILL SET 13PC",
+          "supplier_code": "TM-13321",
+          "quantity": 12,
+          "unit_price": 6.22,
+          "line_total": 74.64,
+          "expected_sku": "DBT-SET"
+        },
+        {
+          "description": "DISC CUTTING 115MM",
+          "supplier_code": "TM-26147",
+          "quantity": 50,
+          "unit_price": 0.62,
+          "line_total": 31.0,
+          "expected_sku": "CUT-115"
+        },
+        {
+          "description": "SET SCREWDRIVER 6PC",
+          "supplier_code": "TM-42369",
+          "quantity": 3,
+          "unit_price": 5.48,
+          "line_total": 16.44,
+          "expected_sku": "SCR-SET"
+        },
+        {
+          "description": "MASK DUST N95",
+          "supplier_code": "TM-37423",
+          "quantity": 100,
+          "unit_price": 0.53,
+          "line_total": 53.0,
+          "expected_sku": "MSK-N95"
+        }
+      ],
+      "subtotal": 763.72,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "total": 763.72
+    },
+    {
+      "id": "inv-048",
+      "file": "inv-048.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "Volt Electrical Co.",
+      "printed_supplier": "Volt Electrical Company",
+      "invoice_number": "V098468",
+      "invoice_date": "2026-11-19",
+      "printed_date": "2026-11-19",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Switch Plate 1-Gang",
+          "supplier_code": "VE-82399",
+          "quantity": 5,
+          "unit_price": 0.87,
+          "line_total": 4.35,
+          "expected_sku": "SWT-1G"
+        },
+        {
+          "description": "MCB 16A",
+          "supplier_code": "VE-87690",
+          "quantity": 25,
+          "unit_price": 2.97,
+          "line_total": 74.25,
+          "expected_sku": "MCB-16A"
+        },
+        {
+          "description": "LED Lamp 9W",
+          "supplier_code": "VE-53254",
+          "quantity": 12,
+          "unit_price": 0.96,
+          "line_total": 11.52,
+          "expected_sku": "LED-09W"
+        }
+      ],
+      "subtotal": 90.12,
+      "tax_rate": 0.05,
+      "tax": 4.51,
+      "total": 94.63
+    },
+    {
+      "id": "inv-049",
+      "file": "inv-049.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "FlowLine Plumbing Supply",
+      "printed_supplier": "FlowLine Plumbing Supply Co.",
+      "invoice_number": "FL/2026/79859",
+      "invoice_date": "2026-11-21",
+      "printed_date": "21-Nov-2026",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "PVC Pp 50mm x 3m",
+          "supplier_code": "PVC-050",
+          "quantity": 5,
+          "unit_price": 4.13,
+          "line_total": 20.65,
+          "expected_sku": "PVC-050"
+        },
+        {
+          "description": "PVC Pp 20mm x 3m",
+          "supplier_code": "PVC-020",
+          "quantity": 24,
+          "unit_price": 1.57,
+          "line_total": 37.68,
+          "expected_sku": "PVC-020"
+        }
+      ],
+      "subtotal": 58.33,
+      "tax_rate": 0.0,
+      "tax": 0.0,
+      "total": 58.33
+    },
+    {
+      "id": "inv-050",
+      "file": "inv-050.jpg",
+      "kind": "image",
+      "layout": "photo",
+      "supplier": "BuildRight Distributors",
+      "printed_supplier": "BuildRight Distributors Ltd",
+      "invoice_number": "INV-2026-13424",
+      "invoice_date": "2026-12-09",
+      "printed_date": "2026-12-09",
+      "currency": "USD",
+      "lines": [
+        {
+          "description": "Plywood Sheet 12mm",
+          "supplier_code": "PLY-012",
+          "quantity": 9,
+          "unit_price": 18.84,
+          "line_total": 169.56,
+          "expected_sku": "PLY-012"
+        },
+        {
+          "description": "Portland Cement 50kg",
+          "supplier_code": "CEM-001",
+          "quantity": 30,
+          "unit_price": 7.4,
+          "line_total": 222.0,
+          "expected_sku": "CEM-001"
+        },
+        {
+          "description": "Wire Nails 50mm 1kg",
+          "supplier_code": "NLS-050",
+          "quantity": 9,
+          "unit_price": 1.73,
+          "line_total": 15.57,
+          "expected_sku": "NLS-050"
+        },
+        {
+          "description": "Steel Rebar 10mm x 6m",
+          "supplier_code": "RBR-010",
+          "quantity": 24,
+          "unit_price": 6.7,
+          "line_total": 160.8,
+          "expected_sku": "RBR-010"
+        },
+        {
+          "description": "River Sand 25kg",
+          "supplier_code": "SND-001",
+          "quantity": 100,
+          "unit_price": 2.09,
+          "line_total": 209.0,
+          "expected_sku": "SND-001"
+        }
+      ],
+      "subtotal": 776.93,
+      "tax_rate": 0.08,
+      "tax": 62.15,
+      "total": 839.08
+    }
+  ]
+}

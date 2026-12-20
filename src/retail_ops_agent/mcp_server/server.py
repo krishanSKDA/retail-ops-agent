@@ -7,16 +7,18 @@ a human-approval step and are added in a later milestone.
 import argparse
 import logging
 import sys
+from datetime import date, datetime
 from typing import Annotated, Literal
 
 from mcp.server import MCPServer
 from mcp.server.mcpserver.exceptions import ToolError
 from mcp_types import ToolAnnotations
-from pydantic import Field
+from pydantic import BaseModel, Field
 from sqlalchemy.orm import Session, sessionmaker
 
 from retail_ops_agent.config import get_settings
 from retail_ops_agent.db import get_session_factory, init_db
+from retail_ops_agent.invoices import service as invoice_service
 from retail_ops_agent.services import inventory
 from retail_ops_agent.services.inventory import (
     LowStockItem,
@@ -42,6 +44,23 @@ Use these tools to answer questions about products, stock levels, sales and supp
 All money values are in the store currency reported by sales_summary. All tools are read-only.
 When asked what to reorder, start with list_low_stock and pay attention to stockout_risk.
 """
+
+
+class InvoiceSummary(BaseModel):
+    id: int
+    created_at: datetime
+    status: str
+    file_name: str
+    supplier: str | None
+    printed_supplier: str
+    invoice_number: str
+    invoice_date: date | None
+    total: float | None
+    currency: str | None
+    line_count: int
+    blocking_count: int
+    warning_count: int
+
 
 Days = Annotated[
     int,
@@ -121,6 +140,24 @@ def create_server(session_factory: sessionmaker[Session] | None = None) -> MCPSe
         """List suppliers with contact details, delivery lead time and number of products supplied."""
         with factory() as session:
             return inventory.list_suppliers(session)
+
+    @mcp.tool(annotations=READ_ONLY)
+    def list_invoices(
+        status: Annotated[
+            Literal["needs_review", "approved", "rejected"] | None,
+            Field(description="Only invoices with this status; omit for all"),
+        ] = "needs_review",
+        limit: Limit = 20,
+    ) -> list[InvoiceSummary]:
+        """Supplier invoices uploaded for processing, newest first. By default, those waiting for review.
+
+        blocking_count > 0 means something must be fixed before the invoice can be approved.
+        """
+        with factory() as session:
+            return [
+                InvoiceSummary(**invoice_service.invoice_summary(i))
+                for i in invoice_service.list_invoices(session, status, limit)
+            ]
 
     @mcp.resource("pos://schema", name="POS data model", mime_type="text/markdown")
     def schema() -> str:
